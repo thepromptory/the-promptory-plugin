@@ -1,0 +1,13 @@
+{
+  "name": "the-promptory",
+  "version": "0.5.0",
+  "description": "Helps small businesses (1–50 people) pick AI tools that actually pay off. Search 175 hand-vetted tools, get a starter stack matched to your business, and book fixed-fee setup.",
+  "author": {
+    "name": "Troy Jones, The Promptory"
+  },
+  "homepage": "https://thepromptory.com",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://thepromptory.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["ai tools", "small business", "ai recommendations", "starter stack", "automation", "implementation"]
+}

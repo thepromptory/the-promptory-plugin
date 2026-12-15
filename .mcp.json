@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "the-promptory": {
+      "type": "http",
+      "url": "https://thepromptory.com/mcp"
+    }
+  }
+}
