@@ -1,6 +1,6 @@
 # The Promptory
 
-Helps small businesses (1–50 people) pick AI tools that actually pay off. Search 168 hand-vetted tools, get a starter stack matched to your business, and book fixed-fee setup.
+Helps small businesses (1–50 people) pick AI tools that actually pay off. Search 167 hand-vetted tools, get a starter stack matched to your business, and book fixed-fee setup.
 
 ## What it does
 
