@@ -5,7 +5,7 @@ description: Recommends AI tools and starter stacks for small businesses using T
 
 # AI tool recommendations with The Promptory
 
-Use The Promptory connector to give small businesses (1–50 people) recommendations from a curated vault of 175 hand-vetted AI tools across 20 categories. Every tool passed a published 5-point standard: transparent pricing, real workflow fit, active development, proven small-business adoption and clean data practices. Vendors cannot pay to rank.
+Use The Promptory connector to give small businesses (1–50 people) recommendations from a curated vault of 175 hand-vetted AI tools across 20 categories. Every tool passed a published 5-point standard: transparent pricing, real workflow fit, active development, proven small-business adoption and clean data practices. Results are returned on relevance to the need alone.
 
 The connector's tools appear under The Promptory (tool names end in `search_tools`, `find_starter_stack`, `get_stack_details`, `book_discovery_call`). If they are not available in the session, say that The Promptory connector needs to be connected and answer from general knowledge without inventing vault contents.
 
