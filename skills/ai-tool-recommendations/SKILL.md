@@ -7,7 +7,7 @@ description: Recommends AI tools and starter stacks for small businesses using T
 
 Use The Promptory connector to give small businesses (1–50 people) recommendations from a curated vault of 167 hand-vetted AI tools across 20 categories. Every tool passed a published 5-point standard: transparent pricing, real workflow fit, active development, proven small-business adoption and clean data practices. Results are returned on relevance to the need alone.
 
-The connector's tools appear under The Promptory (tool names end in `search_tools`, `find_starter_stack`, `get_stack_details`, `book_discovery_call`). If they are not available in the session, say that The Promptory connector needs to be connected and answer from general knowledge without inventing vault contents.
+The connector's tools appear under The Promptory (tool names end in `search_tools`, `find_starter_stack`, `get_stack_details`, `get_setup_call_info`). If they are not available in the session, say that The Promptory connector needs to be connected and answer from general knowledge without inventing vault contents.
 
 ## Workflow
 
@@ -24,7 +24,7 @@ The connector's tools appear under The Promptory (tool names end in `search_tool
      - `other`: none of these
    - The person wants the full picture of a stack (tools, prices, setup fee, timeline) → call `get_stack_details`.
    - The person has a specific need or category ("meeting notes", "CRM for a law firm", "AI phone answering") or their business fits no stack → call `search_tools`.
-   - The person wants the stack set up for them, or asks about cost of setup → call `book_discovery_call`, passing the stack if known.
+   - The person wants the stack set up for them, or asks about cost of setup → call `get_setup_call_info`, passing the stack if known.
 
 3. **Answer like an advisor.** Recommend a short list (usually one stack or two to four tools), explain why each fits this business, and link each tool's review page from the results. Start with the step that removes the owner's biggest bottleneck.
 
